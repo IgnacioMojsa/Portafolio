@@ -1,0 +1,145 @@
+@font-face {
+    font-family: 'ShonenPunk';
+    src: url('ShonenPunk.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'IKnowAGhost';
+    src: url('iknowaghost.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+html{
+    scrollbar-width: none;
+}
+
+.titulo-texto{
+    font-family: 'ShonenPunk', sans-serif;
+    font-size: 250px;
+    text-align: center;
+    color: rgb(253, 251, 251) ;
+    margin-top: 5%;
+    margin-bottom: 0.2%;
+}
+
+.subtitulo-texto{
+    font-family: 'IKnowAGhost', sans-serif;
+    font-size: 45px;
+    font-weight: bold;
+    text-align: center;
+    color: rgb(253, 251, 251) ;
+}
+
+.encabezado-texto{
+    font-family: 'ShonenPunk', sans-serif;
+    font-size: 50px;
+    text-align: center;
+    color: rgb(253, 251, 251) ;
+    margin-left: 1%;
+    margin-top: 1.5%;
+}
+
+.enlaces-proyecto{
+    font-family: 'IKnowAGhost', sans-serif;
+    font-size: 35px;
+    -webkit-text-fill-color: white;
+    text-align: center;
+    color: rgb(253, 251, 251) ;
+}
+
+.enlaces-proyecto > a{
+    margin: 5%;
+}
+
+.parrafo-texto{ 
+    font-family: 'IKnowAGhost', sans-serif;
+    font-size: 30px;
+    text-align: center;
+    color: rgb(253, 251, 251) ; 
+    margin-inline: 5%;
+    margin-block: 1.5%;
+}
+
+.margen{
+    margin-inline: 5%;
+    margin-block: 5%;
+}
+
+.margen-nav{
+    margin: 2.5%;
+}
+
+.nav{
+    display: flex;
+    flex-direction:column-reverse;
+    align-items: center;
+    justify-content: space-between;
+    margin-inline: 20px;
+    width: 100%;
+}
+
+.nav-items{ 
+    display: flex; 
+    gap: 50px;
+    align-items: center;
+    flex-direction: row;
+    font-family: 'IKnowAGhost', sans-serif;
+    font-size: 40px;
+    color: white;
+}
+
+.form-contact{
+    font-family: 'IKnowAGhost', sans-serif;
+    font-size: 40px;
+    background-color: rgb(29, 29, 29);
+    border-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-block: 5%;
+    margin-inline: 30%;
+    padding: 2.5%;
+}
+
+.form-contact > label{
+    font-size: 40px;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.form-contact > button{
+    padding: 1%;
+    margin-top: 2.5%;
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+}
+
+.form-contact input,
+.form-contact textarea {
+    padding: 15px 20px;
+    font-family: 'IKnowAGhost', sans-serif;
+    font-size: 30px;
+    width: 100%;
+}
+
+a{
+    font-weight: bold;
+    text-decoration: none; 
+    -webkit-text-fill-color: white;
+    color: white;
+}    
+
+a:hover{
+    -webkit-text-fill-color: white;
+    -webkit-text-stroke-color: white;
+    -webkit-text-stroke-width: 1.5px;
+}
