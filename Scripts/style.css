@@ -20,6 +20,12 @@ html{
     scrollbar-width: none;
 }
 
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .titulo-texto{
     font-family: 'ShonenPunk', sans-serif;
     font-size: clamp(60px, 14vw, 250px);
