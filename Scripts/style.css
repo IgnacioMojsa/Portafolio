@@ -1,13 +1,13 @@
 @font-face {
     font-family: 'ShonenPunk';
-    src: url('ShonenPunk.ttf') format('truetype');
+    src: url('../Fonts/ShonenPunk.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'IKnowAGhost';
-    src: url('iknowaghost.ttf') format('truetype');
+    src: url('../Fonts/iknowaghost.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
@@ -18,7 +18,7 @@ html{
 
 .titulo-texto{
     font-family: 'ShonenPunk', sans-serif;
-    font-size: 250px;
+    font-size: clamp(60px, 14vw, 250px);
     text-align: center;
     color: rgb(253, 251, 251) ;
     margin-top: 5%;
@@ -27,7 +27,7 @@ html{
 
 .subtitulo-texto{
     font-family: 'IKnowAGhost', sans-serif;
-    font-size: 45px;
+    font-size: clamp(24px, 3vw, 45px);
     font-weight: bold;
     text-align: center;
     color: rgb(253, 251, 251) ;
@@ -35,7 +35,7 @@ html{
 
 .encabezado-texto{
     font-family: 'ShonenPunk', sans-serif;
-    font-size: 50px;
+    font-size: clamp(32px, 4vw, 50px);
     text-align: center;
     color: rgb(253, 251, 251) ;
     margin-left: 1%;
@@ -56,7 +56,7 @@ html{
 
 .parrafo-texto{ 
     font-family: 'IKnowAGhost', sans-serif;
-    font-size: 30px;
+    font-size: clamp(18px, 2vw, 30px);
     text-align: center;
     color: rgb(253, 251, 251) ; 
     margin-inline: 5%;
@@ -72,22 +72,29 @@ html{
     margin: 2.5%;
 }
 
+.footer{
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5%;
+    gap: clamp(15px, 3vw, 50px);
+}
+
 .nav{
     display: flex;
     flex-direction:column-reverse;
     align-items: center;
     justify-content: space-between;
-    margin-inline: 20px;
-    width: 100%;
 }
 
 .nav-items{ 
     display: flex; 
-    gap: 50px;
     align-items: center;
     flex-direction: row;
     font-family: 'IKnowAGhost', sans-serif;
-    font-size: 40px;
+    gap: clamp(15px, 3vw, 50px);
+    font-size: clamp(22px, 3vw, 40px);
     color: white;
 }
 
