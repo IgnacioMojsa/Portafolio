@@ -8,6 +8,8 @@
     <link rel="icon" type="image/x-icon" href="../Imagenes/Icono.png">
     <link rel='stylesheet' href='style.css'>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/rough-notation@VERSION/lib/rough-notation.iife.js"></script>
 </head>
 
 <header class="margen-nav"> 
@@ -26,34 +28,186 @@
 
 <!-- // --- La Playa --- // -->
 
-<section>
-  <div class="encabezado-texto"> La Playa </div>
-  <p class="parrafo-texto"> La Playa es un juego de simulacion de navegador desarrollado con javascript y la libreria PixiJS. </p>
-  <div class="enlaces-proyecto" >
-    <a href="https://github.com/IgnacioMojsa/LaPlaya.git" target="_blank" rel="noopener noreferrer"> REPOSITORIO </a>
-    <a href="https://ignaciomojsa.github.io/LaPlaya/" target="_blank" rel="noopener noreferrer"> JUGAR </a>
+<section class="margen-proyectos">
+  <button class="flecha anterior" type="button" data-bs-target="#carouselExampleContent" data-bs-slide="prev" aria-label="Anterior">
+    <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+      <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+    </svg>
+  </button>
+  
+  <div id="carouselExampleContent" class="carousel slide">
+    <div class="carousel-inner rounded-5">
+      <div class="carousel-item active">
+        <div class="slide-juego d-flex flex-column justify-content-cente rounded-5" style="background-image: url('../Imagenes/LaPlaya.png');">
+          <h3 class="titulo-juego izquierda"> LA PLAYA </h3>
+          <p class="descripcion-texto">
+            Cumpli con el rol de un guardavidas de la costa argentina. Realiza diversas
+            tareas y mantene el orden en la playa hasta que finalice tu jornada laboral.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="slide-juego d-flex flex-column justify-content-cente rounded-5" style="background-image: url('../Imagenes/LaPlayaGameplay1.png')">
+          <h3 class="titulo-juego derecha">LA PLAYA</h3>
+          <p class="descripcion-texto derecha">
+            Echá un vistazo al repositorio del juego. Podes mirar el 
+            codigo y la estructuracion del mismo</p>
+          <div class="enlaces-align"><a class="enlaces-proyecto" href="https://github.com/IgnacioMojsa/LaPlaya.git" target="_blank" rel="noopener noreferrer">
+              REPOSITORIO
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="slide-juego d-flex flex-column justify-content-cente rounded-5" style="background-image: url('../Imagenes/LaPlayaGameplay2.png')">
+          <h3 class="titulo-juego derecha">LA PLAYA</h3>
+          <p class="parrafo-introductorio derecha">Combine custom content with controls, indicators, and the overlay layout.</p>
+          <div class="enlaces-align"><a class="enlaces-proyecto" href="https://ignaciomojsa.github.io/LaPlaya/" target="_blank" rel="noopener noreferrer">
+              JUGAR
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
+
+  <button class="flecha siguiente" type="button" data-bs-target="#carouselExampleContent" data-bs-slide="next" aria-label="Siguiente">
+    <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+      <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+    </svg>
+  </button>
 </section>
 
 <!-- // --- Arachnida --- // -->
 
-<section>
+<section class="margen-proyectos">
+  <button class="flecha anterior" type="button" data-bs-target="#carouselExampleContent1" data-bs-slide="prev" aria-label="Anterior">
+    <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+      <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+    </svg>
+  </button>
+  
+  <div id="carouselExampleContent1" class="carousel slide">
+    <div class="carousel-inner rounded-5">
+      <div class="carousel-item active">
+        <div class="slide-juego d-flex flex-column justify-content-cente rounded-5" style="background-image: url('../Imagenes/ArachnidaConceptoDerrota.png');">
+          <h3 class="titulo-juego izquierda"> ARACHNIDA </h3>
+          <p class="descripcion-texto">
+            Ponete en la piel de Arachnida, una pequeña araña 
+            que debera defender su cueva de los invasores que 
+            buscan amenazar la tranquilidad de su hogar.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="slide-juego d-flex flex-column justify-content-cente rounded-5" style="background-image: url('../Imagenes/ArachnidaGameplay1.png')">
+          <h3 class="titulo-juego derecha">ARACHNIDA</h3>
+          <p class="descripcion-texto derecha">
+            Echá un vistazo al repositorio del juego. Podes mirar el 
+            codigo y la estructuracion del mismo</p>
+          <div class="enlaces-align"><a class="enlaces-proyecto" href="https://github.com/IgnacioMojsa/Arachnida.git" target="_blank" rel="noopener noreferrer">
+              REPOSITORIO
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="slide-juego d-flex flex-column justify-content-cente rounded-5" style="background-image: url('../Imagenes/ArachnidaGameplay2.png')">
+          <h3 class="titulo-juego derecha">ARACHNIDA</h3>
+          <p class="parrafo-introductorio derecha">Combine custom content with controls, indicators, and the overlay layout.</p>
+          <div class="enlaces-align"><a class="enlaces-proyecto" href="https://ignaciomojsa.github.io/Arachnida/" target="_blank" rel="noopener noreferrer">
+              JUGAR
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="flecha siguiente" type="button" data-bs-target="#carouselExampleContent1" data-bs-slide="next" aria-label="Siguiente">
+    <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+      <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+    </svg>
+  </button>
+</section>
+
+<!-- <section>
   <div class="encabezado-texto"> Arachnida </div>
   <p class="parrafo-texto"> Arachnida es un juego de navegador desarrollado con javascript y la libreria PixiJS. En el juego, 
     vas a tener que dispararle y matar a los enemigos que vayan apareciendo. A medida que transcurre el tiempo, 
     nuevos y distintos oponentes aparecen, mientras que los ya derrotados regresan fortalecidos con el paso de los niveles. Para pasar de nivel, 
     tenes que eliminar cierta cantidad de enemigos ya preestablecida.</p>
   
-    <div class="enlaces-proyecto" >
+  <div id="carouselPeek" class="carousel slide" data-bs-ends="loop" data-bs-autoplay="true" data-bs-interval="5000" style="--bs-carousel-items-peek: 20%; --bs-carousel-items-gap: 2.5%;">
+    <div class="carousel-inner">
+      <div class="carousel-item"><img src="../Imagenes/ArachnidaPoster.png" class="d-block w-100 rounded-5" alt="..."></div>
+      <div class="carousel-item active"><img src="../Imagenes/ArachnidaGameplay1.png" class="d-block w-100 rounded-5" alt="..."></div>
+      <div class="carousel-item"><img src="../Imagenes/ArachnidaGameplay2.png" class="d-block w-100 rounded-5" alt="..."></div>  
+    </div>  
+  </div>
+
+  <div class="enlaces-proyecto" >
     <a href="https://github.com/IgnacioMojsa/Arachnida.git" target="_blank" rel="noopener noreferrer"> REPOSITORIO </a>
     <a href="https://ignaciomojsa.github.io/Arachnida/" target="_blank" rel="noopener noreferrer"> JUGAR </a>
   </div>
-</section>
+</section> -->
 
 <!-- // --- Cibeelization --- // -->
 
-<section>
-  <div class="encabezado-texto"> Cibeelization </div>
+<section class="margen-proyectos">
+  <button class="flecha anterior" type="button" data-bs-target="#carouselExampleContent2" data-bs-slide="prev" aria-label="Anterior">
+    <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+      <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+    </svg>
+  </button>
+  
+  <div id="carouselExampleContent2" class="carousel slide">
+    <div class="carousel-inner rounded-5">
+      <div class="carousel-item active">
+        <div class="slide-juego d-flex flex-column justify-content-cente rounded-5" style="background-image: url('../Imagenes/Cibeelization.png');">
+          <h3 class="titulo-juego izquierda"> CIBEELIZATION </h3>
+          <p class="descripcion-texto">
+            Liderá tu colmena, conquistá territorios, administrá tus recursos y 
+            trazá tu estrategia en un mundo donde cada 
+            decisión puede decidir el destino de tu reina.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="slide-juego d-flex flex-column justify-content-cente rounded-5" style="background-image: url('../Imagenes/CibeelizationGameplay1.png')">
+          <h3 class="titulo-juego derecha"> CIBEELIZATION </h3>
+          <p class="descripcion-texto derecha">
+            Echá un vistazo al repositorio del juego. Podes mirar el 
+            codigo y la estructuracion del mismo</p>
+          <div class="enlaces-align"><a class="enlaces-proyecto" href="https://github.com/IgnacioMojsa/Cibeelization.git" target="_blank" rel="noopener noreferrer">
+              REPOSITORIO
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="slide-juego d-flex flex-column justify-content-cente rounded-5" style="background-image: url('../Imagenes/CibeelizationGameplay2.png')">
+          <h3 class="titulo-juego derecha"> CIBEELIZATION </h3>
+          <p class="parrafo-introductorio derecha">Combine custom content with controls, indicators, and the overlay layout.</p>
+          <div class="enlaces-align"><a class="enlaces-proyecto" href="https://ignaciomojsa.github.io/LaPlaya/" target="_blank" rel="noopener noreferrer">
+              JUGAR
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="flecha siguiente" type="button" data-bs-target="#carouselExampleContent2" data-bs-slide="next" aria-label="Siguiente">
+    <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+      <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+    </svg>
+  </button>
+  
+  <!-- <div class="encabezado-texto"> Cibeelization </div>
   <p class="parrafo-texto"> Cibeelization es un juego desarrollado con el motor de videojuegos Godot y el lenguaje C#. Es un juego multijugador competitivo 
     en el que cada jugador podrá controlar una abeja reina y sus súbditas en una colmena, conquistando el territorio o luchando contra los demás 
     jugadores y sus peones. El mismo se desarrolla por turnos, y se utilizan los dados para determinar la cantidad de movimientos del jugador al 
@@ -63,7 +217,8 @@
   <div class="enlaces-proyecto" >
     <a href="https://github.com/IgnacioMojsa/Cibeelization.git" target="_blank" rel="noopener noreferrer"> REPOSITORIO </a>
     <a href="" target="_blank" rel="noopener noreferrer"> JUGAR </a>
-  </div>
+  </div> -->
+
 </section>
 
 <footer class="footer">
@@ -74,6 +229,9 @@
   </a>
   <a href="https://www.linkedin.com/in/ignaciomojsa/" target="_blank" rel="noopener noreferrer">
     <img src="../Imagenes/Linkedin.svg" class="footer-icon"> 
+  </a>
+  <a href="https://www.instagram.com/mojaza_" target="_blank" rel="noopener noreferrer">
+    <img src="../Imagenes/Instagram.svg" class="footer-icon"> 
   </a>
 </footer>
 

@@ -26,6 +26,23 @@ img {
     height: auto;
 }
 
+.titulo-juego{
+    font-family: 'ShonenPunk', sans-serif;
+    font-size: clamp(82px, 4vw, 100px);
+    text-align: center;
+    color: rgb(253, 251, 251) ;
+    margin-top: 1.5%;
+}
+
+.parrafo-introductorio{
+    font-family: 'IKnowAGhost', sans-serif;
+    font-size: clamp(20px, 2vw, 32px);
+    text-align: left;
+    margin-top: 2.5%;
+    width: 50%;
+    color: rgb(253, 251, 251) ; 
+}
+
 .titulo-texto{
     font-family: 'ShonenPunk', sans-serif;
     font-size: clamp(60px, 14vw, 250px);
@@ -48,8 +65,35 @@ img {
     font-size: clamp(32px, 4vw, 50px);
     text-align: center;
     color: rgb(253, 251, 251) ;
-    margin-left: 1%;
     margin-top: 1.5%;
+}
+
+.descripcion-texto{
+    font-family: 'IKnowAGhost', sans-serif;
+    font-size: clamp(24px, 3vw, 45px);
+    text-align: left;
+    color: rgb(253, 251, 251) ;
+    margin-top: 2.5%;
+    width: 50%;
+}
+
+.descripcion-texto.derecha{
+    text-align: right;
+    padding-left: 50%;
+    width: 100%;
+}
+
+.titulo-juego.izquierda{
+    text-align: left;
+}
+
+.titulo-juego.derecha{
+    text-align: right;
+}
+
+.parrafo-introductorio.derecha{
+    text-align: right;
+    width: 100%;
 }
 
 .consulta-encabezado{
@@ -72,14 +116,32 @@ img {
 
 .enlaces-proyecto{
     font-family: 'IKnowAGhost', sans-serif;
-    font-size: 35px;
+    font-size: clamp(22px, 2.5vw, 35px);
+    display: inline-block;
+    background: rgba(0, 0, 0, 0.418);
+    border: 3px solid white;
+    border-width: 3px 5px 2px 4px;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    cursor: pointer;
+    transition: transform 0.2s;
     -webkit-text-fill-color: white;
     text-align: center;
+    align-content: end;
+    padding: 1.5%;
+    margin-block: 3.5%;
     color: rgb(253, 251, 251) ;
 }
 
 .enlaces-proyecto > a{
-    margin: 5%;
+    margin-block: 5%;
+}
+
+.enlaces-proyecto:hover {
+    transform: rotate(-1.5deg) scale(1.04);
+}
+
+.enlaces-align{
+    text-align: right;
 }
 
 .parrafo-texto{ 
@@ -94,6 +156,24 @@ img {
 .margen{
     margin-inline: 5%;
     margin-block: 5%;
+}
+
+.margen-proyectos{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: clamp(6px, 1.5vw, 20px);
+    margin: 2.5%;
+}
+
+.margen-proyectos > button{
+    flex: 0 0 auto;
+    margin: 0;
+}
+
+.margen-proyectos > .carousel{
+    flex: 1 1 0;              
+    min-width: 0;                     
 }
 
 .margen-nav{
@@ -116,6 +196,57 @@ img {
     justify-content: center;
     margin: 5%;
     gap: clamp(15px, 3vw, 50px);
+}
+
+.slide-juego{
+    position: relative;
+    min-height: 320px;
+    aspect-ratio: 16 / 9;
+    padding: 2.5%;
+    background-size: cover;
+    background-position: center;
+}
+
+.slide-juego::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.slide-juego > * {
+    position: relative;
+}
+
+.flecha{
+    flex: 0 0 auto;
+    display: grid;
+    place-items: center;
+    width: clamp(36px, 4vw, 56px);
+    aspect-ratio: 1;
+    padding: 0;
+    margin: 0;
+    background: rgba(0, 0, 0, 0.418);
+    color: rgb(253, 251, 251);
+    border: 3px solid white;
+    border-width: 3px 4px 2px 3px;
+    border-radius: 60% 40% 55% 45% / 45% 55% 40% 60%;   /* esquinas irregulares */
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.flecha svg{
+    width: 50%;
+    height: 50%;
+}
+
+.flecha.siguiente svg{
+    transform: scaleX(-1); 
+}
+
+.flecha:hover{
+    transform: rotate(-3deg) scale(1.08);
 }
 
 .contacto{
