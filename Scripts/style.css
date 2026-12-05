@@ -231,7 +231,7 @@ img {
     color: rgb(253, 251, 251);
     border: 3px solid white;
     border-width: 3px 4px 2px 3px;
-    border-radius: 60% 40% 55% 45% / 45% 55% 40% 60%;   /* esquinas irregulares */
+    border-radius: 60% 40% 55% 45% / 45% 55% 40% 60%; 
     cursor: pointer;
     transition: transform 0.2s;
 }
@@ -301,7 +301,6 @@ img {
     font-family: 'IKnowAGhost', sans-serif;
     font-size: 40px;
     background-color: rgb(29, 29, 29);
-    border-color: white;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -309,6 +308,10 @@ img {
     padding: 2.5%;
     flex: 1 1 520px; 
     max-width: 650px;
+    border: 3px solid rgb(24, 24, 24);
+    border-width: 3px 5px 2px 4px;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    -webkit-text-fill-color: white;
 }
 
 .form-contact > label{
@@ -327,6 +330,10 @@ img {
     display: flex;
     flex-direction: column;
     align-items:flex-start;
+    border: 3px solid rgb(255, 255, 255);
+    border-width: 3px 5px 2px 4px;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    transition: transform 0.2s;
 }
 
 .form-contact input,
@@ -335,6 +342,15 @@ img {
     font-family: 'IKnowAGhost', sans-serif;
     font-size: 30px;
     width: 100%;
+    border: 3px solid rgb(49, 49, 49);
+    border-width: 3px 5px 2px 4px;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    -webkit-text-fill-color: white;
+}
+
+.form-contact input::placeholder,
+.form-contact textarea::placeholder {
+    -webkit-text-fill-color: rgb(116, 116, 116);
 }
 
 a{
