@@ -20,7 +20,7 @@ html{
     scrollbar-width: none;
 }
 
-img {
+img{
     display: block;
     max-width: 100%;
     height: auto;
@@ -62,7 +62,7 @@ img {
 
 .encabezado-texto{
     font-family: 'ShonenPunk', sans-serif;
-    font-size: clamp(32px, 4vw, 50px);
+    font-size: clamp(60px, 8vw, 100px);
     text-align: center;
     line-height: 170%;
     color: rgb(253, 251, 251) ;
@@ -147,7 +147,7 @@ img {
 
 .parrafo-texto{ 
     font-family: 'IKnowAGhost', sans-serif;
-    font-size: clamp(18px, 2vw, 30px);
+    font-size: clamp(25px, 4vw, 50px);
     text-align: center;
     color: rgb(253, 251, 251) ; 
     margin-inline: 5%;
@@ -155,8 +155,8 @@ img {
 }
 
 .margen{
-    margin-inline: 5%;
-    margin-block: 5%;
+    margin: 7.5%;
+    margin-top: 9.5%;
 }
 
 .margen-proyectos{
@@ -271,7 +271,9 @@ img {
     flex-direction:row;
     align-items: center;
     justify-content: center;
-    padding: 1.5%;
+    margin-top: 2%;
+    margin-bottom: 1%;
+    padding: 0.5%;
     gap: clamp(15px, 3vw, 50px);
 }
 
@@ -313,7 +315,7 @@ img {
     align-items: center;
     gap: 0.6em;
     font-family: 'IKnowAGhost', sans-serif;
-    font-size: clamp(20px, 2.2vw, 32px);
+    font-size: clamp(30px, 2.5vw, 42px);
     color: rgb(253, 251, 251);
     background: rgba(255, 255, 255, 0.06);
     border: 3px solid white;
