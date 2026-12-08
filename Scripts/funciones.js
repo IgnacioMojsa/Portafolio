@@ -1,4 +1,4 @@
-const EmailJS_Public_Key = -WnJtaZSvKRsgKJml;
+const EmailJS_Public_Key = WnJtaZSvKRsgKJml;
 const EmailJS_Service_ID = service_bkeqan5;
 const EmailJS_Template_ID = template_he7to57;
 
