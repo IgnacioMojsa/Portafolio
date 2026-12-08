@@ -1,6 +1,6 @@
 const EmailJS_Public_Key = 'cH1KfrEJgPn4xRr5a';
 const EmailJS_Service_ID = 'service_bkeqan5';
-const EmailJS_Template_ID = 'template_he7to57';
+const EmailJS_Template_ID = 'template_8fk7nbi';
 
 emailjs.init({
     publicKey: EmailJS_Public_Key,
