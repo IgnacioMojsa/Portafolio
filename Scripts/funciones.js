@@ -1,6 +1,6 @@
-const EmailJS_Public_Key = "cH1KfrEJgPn4xRr5a";
-const EmailJS_Service_ID = "service_bkeqan5";
-const EmailJS_Template_ID = "template_he7to57";
+const EmailJS_Public_Key = 'cH1KfrEJgPn4xRr5a';
+const EmailJS_Service_ID = 'service_bkeqan5';
+const EmailJS_Template_ID = 'template_he7to57';
 
 emailjs.init({
     publicKey: EmailJS_Public_Key,
@@ -13,7 +13,8 @@ function guardarMensaje(form){
         name: datos.get('name').trim(),
         email: datos.get('email').trim(),
         subject: datos.get('subject').trim(),
-        message: datos.get('message').trim()
+        message: datos.get('message').trim(),
+        time:    new Date().toLocaleString('es-AR')
     }
 }
 
@@ -44,9 +45,9 @@ async function enviarMensaje(evento){
     finally{
         boton.disabled = false;
     }
+}
 
-    const formContacto = document.getElementById('form-contacto');
-    if(formContacto){                                
-        formContacto.addEventListener('submit', enviarMensaje);
-    }
+const formContacto = document.getElementById('form-contacto');
+if(formContacto){                                
+    formContacto.addEventListener('submit', enviarMensaje);
 }
