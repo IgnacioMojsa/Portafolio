@@ -397,6 +397,18 @@ img{
     -webkit-text-fill-color: rgb(116, 116, 116);
 }
 
+.estado-form{
+    font-family: 'IKnowAGhost', sans-serif;
+    font-size: clamp(18px, 2vw, 26px);
+    color: rgb(253, 251, 251);
+    text-align: center;
+    margin-top: 3%;
+}
+
+.estado-form.error{
+    color: rgb(105, 16, 16);
+}
+
 a{
     font-weight: bold;
     text-decoration: none; 
