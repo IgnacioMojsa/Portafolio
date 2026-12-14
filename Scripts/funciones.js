@@ -48,6 +48,7 @@ async function enviarMensaje(evento){
 }
 
 const formContacto = document.getElementById('form-contacto');
+
 if(formContacto){                                
     formContacto.addEventListener('submit', enviarMensaje);
 }
