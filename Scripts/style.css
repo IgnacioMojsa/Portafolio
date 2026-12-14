@@ -182,10 +182,24 @@ img{
 }
 
 .redes{
+    font-family: 'ShonenPunk', sans-serif;
+    font-size: 40px;
     display: flex;
-    flex-direction:row;
+    flex-direction:column;
     align-items: center;
     justify-content: center;
+    margin: 5%;
+}
+
+.redes-items{
+    font-family: 'IKnowAGhost', sans-serif;
+    font-size: 30px;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin: 5%;
     gap: clamp(15px, 3vw, 50px);
 }
 
